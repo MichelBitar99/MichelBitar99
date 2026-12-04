@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Michel Bitar. Engineering Manager and hands-on tech lead in Beirut. I run production systems and the teams behind them. Then I go build more of them.">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', 'Segoe UI Mono', Consolas, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .ink { fill: #eceae4; }
+    .ink2 { fill: #bdbab2; }
+    .mute { fill: #8e8c86; }
+    .acc { fill: #ffb020; }
+    .ok { fill: #4ede8c; }
+    .beat { animation: beat 2s ease-in-out infinite; }
+    @keyframes beat { 50% { opacity: .35; } }
+    .l { opacity: 0; animation: in .25s ease-out forwards; }
+    .l1 { animation-delay: .4s; } .l2 { animation-delay: 1.1s; } .l3 { animation-delay: 1.8s; }
+    .l4 { animation-delay: 2.5s; } .l5 { animation-delay: 3.2s; } .l6 { animation-delay: 3.9s; }
+    .l7 { animation-delay: 4.6s; }
+    @keyframes in { to { opacity: 1; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect width="1200" height="440" rx="14" fill="#0f1012"/>
+  <rect x=".5" y=".5" width="1199" height="439" rx="14" fill="none" stroke="#2a2c30"/>
+
+  <!-- top bar -->
+  <text x="48" y="44" class="mono" font-size="14"><tspan class="mute">~/ </tspan><tspan class="ink" font-weight="700">michel.bitar</tspan><tspan class="mute"> / prod</tspan></text>
+  <text x="1152" y="44" class="mono ok" font-size="14" text-anchor="end"><tspan class="beat">●</tspan> all systems operational · BEY</text>
+  <line x1="48" y1="70" x2="1152" y2="70" stroke="#2a2c30"/>
+
+  <!-- hero copy -->
+  <text x="48" y="122" class="mono acc" font-size="13" letter-spacing="1">ENGINEERING MANAGER · HANDS-ON TECH LEAD · BEIRUT</text>
+  <g class="sans" font-size="42" font-weight="600" letter-spacing="-1">
+    <text x="46" y="182" class="ink">I run production systems</text>
+    <text x="46" y="232" class="ink">and the teams behind them.</text>
+    <text x="46" y="282" class="mute">Then I go build more</text>
+    <text x="46" y="332" class="mute">of them.</text>
+  </g>
+  <text x="48" y="384" class="sans ink2" font-size="16">Michel Bitar · 6+ years shipping production systems.</text>
+  <text x="48" y="410" class="mono mute" font-size="13">→ the terminal on michelbitar.dev is real. Try ls.</text>
+
+  <!-- terminal -->
+  <rect x="690" y="104" width="462" height="262" rx="10" fill="#0a0b0c" stroke="#2a2c30"/>
+  <path d="M700 104h442a10 10 0 0 1 10 10v28H690v-28a10 10 0 0 1 10-10z" fill="#131417"/>
+  <line x1="690" y1="142" x2="1152" y2="142" stroke="#1e2024"/>
+  <circle cx="712" cy="123" r="5.5" fill="#3a3c41"/>
+  <circle cx="730" cy="123" r="5.5" fill="#3a3c41"/>
+  <circle cx="748" cy="123" r="5.5" fill="#3a3c41"/>
+  <text x="770" y="128" class="mono mute" font-size="13">michel@prod: ~</text>
+
+  <g class="mono" font-size="13.5" xml:space="preserve">
+    <text x="708" y="172" class="l l1"><tspan class="ok">michel@prod:~$ </tspan><tspan class="ink">whoami</tspan></text>
+    <text x="708" y="196" class="l l2 ink2">Engineering Manager @ Cardinal Health</text>
+    <text x="708" y="226" class="l l3"><tspan class="ok">michel@prod:~$ </tspan><tspan class="ink">ls ventures/</tspan></text>
+    <text x="708" y="250" class="l l4 ink2">ouda.ai   ganttsmart.com   sideq.io</text>
+    <text x="708" y="280" class="l l5"><tspan class="ok">michel@prod:~$ </tspan><tspan class="ink">uptime</tspan></text>
+    <text x="708" y="304" class="l l6 ink2">7,700+ devices · 800+ rps · 99.9%</text>
+    <g class="l l7">
+      <text x="708" y="334"><tspan class="ok">michel@prod:~$ </tspan><tspan class="ink">open michelbitar.dev </tspan><tspan class="acc cursor">█</tspan></text>
+    </g>
+  </g>
+</svg>

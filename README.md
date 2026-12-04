@@ -1,210 +1,108 @@
-<div align="center">
+<a href="https://michelbitar.dev">
+  <img src="assets/header.svg" width="100%" alt="Michel Bitar. Engineering Manager and hands-on tech lead in Beirut. I run production systems and the teams behind them. Then I go build more of them." />
+</a>
 
-<!-- HEADER: Animated typing SVG -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=900&height=100&lines=%F0%9F%91%8B+Hey%2C+I'm+Michel+Bitar;Engineering+Manager+%7C+AI+Builder+%7C+Backend+Architect" alt="Typing SVG" /></a>
+<p align="center">
+  <samp>
+    <a href="https://michelbitar.dev"><b>michelbitar.dev</b></a> ·
+    <a href="https://linkedin.com/in/michel-bitar">linkedin</a> ·
+    <a href="https://ouda.ai">ouda.ai</a> ·
+    <a href="https://ganttsmart.com">ganttsmart</a> ·
+    <a href="https://sideq.io">sideq.io</a> ·
+    <a href="https://www.coursera.org/projects/automation-with-ansible--web-server-deployment">coursera</a>
+  </samp>
+</p>
 
-<!-- Subtle tagline -->
-<br/>
-<samp>building AI platforms by day · shipping startups by night · automating everything in between</samp>
-
-<br/><br/>
-
-<!-- Quick social badges -->
-[![LinkedIn](https://img.shields.io/badge/-Linkedin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/michel-bitar)
-[![SideQ](https://img.shields.io/badge/-sideq.io-6C63FF?style=flat&logo=safari&logoColor=white)](https://sideq.io)
-[![Coursera](https://img.shields.io/badge/-Coursera_Instructor-0056D2?style=flat&logo=coursera&logoColor=white)](https://www.coursera.org/projects/automation-with-ansible--web-server-deployment)
-[![GitHub](https://img.shields.io/badge/-MichelBitar99-181717?style=flat&logo=github&logoColor=white)](https://github.com/MichelBitar99)
-
-</div>
-
----
-
-<img align="right" src="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="230" />
+<img src="assets/metrics.svg" width="100%" alt="7,700+ field devices managed. 800+ requests per second at 99.9% availability. About 60% fewer production alerts. 3,900+ OUDA users in month one. 570+ GanttSmart users." />
 
 ### `$ whoami`
 
 ```yaml
-name: Michel Bitar
 role: Software Engineering Manager @ Cardinal Health
-side_quest: Co-Founder @ sideq.io
-location: Lebanon
+team: 4 engineers, 10+ production services, the platforms behind 7,700+ field devices
+side_quests: [Co-Founder @ ouda.ai, Author @ ganttsmart.com, Co-Founder @ sideq.io]
 education: BSc Computer Science @ USEK (GPA 4.0)
-currently:
-  - integrating AI into 3 existing solutions
-  - leading a cross-functional team of 4 engineers
-  - providing technical consultancy for 3 startups
-  - freelancing for 10+ clients through sideq.io
-  - delivering a full-fletched ERP implementation for a multi national client
-fun_fact: "I reduced manual evaluation time by 80% with AI, then automated the rest"
+started: "first batch script at 10, still automating everything"
 ```
 
-<br clear="right"/>
-
----
-
-### 🤖 AI & LLM Work
-
-<div align="center">
-
-> I design and build **production AI systems** — not just prototypes.
-
-</div>
-
-```text
-
-⚙️  AI-Assisted Evaluation   Integrated LLM APIs into an existing system, reducing manual evaluation
-                              time by 80% while keeping humans in the loop.
-
-🔗 Prompt Engineering       Designing prompts and orchestration flows for production RAG pipelines
-                              with structured retrieval and citation.
-
-📡 MCP Integration          Connecting AI models to enterprise tools and internal systems via MCP
-                              (Model Context Protocol) for real-time knowledge access.
-```
-
----
-
-### 🧰 Toolbelt
-
-<div align="center">
-
-<!-- Backend & Architecture -->
-<img src="https://skillicons.dev/icons?i=java,spring,python,typescript,javascript&theme=dark" alt="Backend" />
-<br/>
-<!-- AI & Data -->
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,react,nodejs,bash&theme=dark" alt="AI & Frontend" />
-<br/>
-<!-- Cloud & DevOps -->
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,terraform&theme=dark" alt="Cloud & DevOps" />
-<br/>
-<!-- Data & Monitoring -->
-<img src="https://skillicons.dev/icons?i=postgres,redis,grafana,prometheus,github&theme=dark" alt="Data & Monitoring" />
-
-</div>
-
----
-
-### 📊 The Numbers Game
-
-<div align="center">
-
-<a href="https://github.com/MichelBitar99">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MichelBitar99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&rank_icon=percentile&include_all_commits=true&count_private=true" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/MichelBitar99">
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=MichelBitar99&theme=tokyonight&hide_border=true&background=00000000" />
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/MichelBitar99">
-  <img src="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="95%" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/MichelBitar99">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MichelBitar99&theme=tokyo-night&hide_border=true&bg_color=00000000&color=6C63FF&line=6C63FF&point=FFFFFF&area=true&area_color=6C63FF" width="95%" />
-</a>
-
-</div>
-
----
-
-### 🐍 Watch My Contributions Get Eaten
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake.svg" />
-  <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake.svg" />
-</picture>
-
-</div>
-
----
-
-### ⏱️ Weekly Coding Stats
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 23 October 2026 - To: 30 October 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
----
-
-### 🏗️ What I'm Building
-
-<div align="center">
+### `$ ls ventures/`
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-#### 🚀 [sideq.io](https://sideq.io)
-*Freelance development & startup studio*<br/>
-15+ clients served. Custom backend systems, SaaS apps, and AI-assisted workflows for startups.
+<a href="https://ouda.ai"><img src="assets/shots/ouda.webp" alt="OUDA: a living room redesigned with real furniture" /></a>
+<h4><a href="https://ouda.ai">OUDA</a> · <sub>co-founder, engineering lead</sub></h4>
+AI room redesign with real, buyable furniture. <b>3,900+ users</b> in month one with zero paid ads, and 1st place at Creators Summit Lebanon.
 <br/><br/>
-`freelance` `saas` `ai-workflows` `architecture`
-
+<code>multi-model-ai</code> <code>spring-boot</code> <code>expo</code> <code>pgvector</code>
 </td>
 <td width="50%" valign="top">
-
-#### 🎓 Coursera Instructor
-*Automation with Ansible — 300+ learners*<br/>
-Published a guided project teaching hands-on infrastructure automation with Ansible.
+<a href="https://ganttsmart.com"><img src="assets/shots/ganttsmart.webp" alt="GanttSmart: a Gantt timeline of Linear issues" /></a>
+<h4><a href="https://ganttsmart.com">GanttSmart</a> · <sub>author, open source</sub></h4>
+A Gantt timeline for Linear. Drag to reschedule and it writes back to Linear. <b>570+ users</b>, zero marketing.
 <br/><br/>
-`ansible` `devops` `automation` `teaching`
-
+<code>react</code> <code>typescript</code> <code>supabase</code> <code>graphql</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sideq.io"><img src="assets/shots/erp.webp" alt="ERP dashboard delivered for a European group" /></a>
+<h4><a href="https://sideq.io">sideq.io</a> · <sub>freelance studio</sub></h4>
+15+ clients since 2019, including a full ERP for a group of <b>9 companies in 3 countries</b>.
+<br/><br/>
+<code>erp</code> <code>terraform</code> <code>saas</code> <code>ai-workflows</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/projects/automation-with-ansible--web-server-deployment"><img src="assets/shots/coursera.webp" alt="Automation with Ansible on Coursera" /></a>
+<h4><a href="https://www.coursera.org/projects/automation-with-ansible--web-server-deployment">Automation with Ansible</a> · <sub>Coursera</sub></h4>
+My guided project on deploying a web server with Ansible. <b>300+ learners</b>.
+<br/><br/>
+<code>ansible</code> <code>linux</code> <code>devops</code> <code>teaching</code>
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-### 🏆 Highlights
+### `$ cat ai.log`
 
 ```text
-✔ 6+ years building production systems used by 7500+ users/clients
-✔ Designed AI platforms for organizations leveraging LLMs, RAG & MCP
-✔ Scaled application services to 700+ requests/second
-✔ Migrated observability across 2,500+ VMs at Sodexo (Dynatrace → Datadog)
-✔ Built automation tooling for Toyota Motor Europe & Daikin
-✔ Co-authored "What's New in Spring Boot 3" publication
-✔ BSc Computer Science — USEK, GPA 4.0
+ouda        multi-model engine routes each task to the right model, finds real products in pgvector,
+            then places them into the user's own photo
+knowledge   source-cited answers over internal docs and systems with RAG, MCP and LLM APIs
+evaluation  100+ crop parameters scored from a photo in under 30s, ~70% less manual work,
+            a human in the loop when confidence is low
 ```
 
----
+### `$ tail deploy.log`
 
-<div align="center">
+```text
+2026  launched OUDA · 1st place at Creators Summit Lebanon
+2026  shipped GanttSmart as open source
+2025  published a Coursera guided project on Ansible
+2024  Software Engineering Manager @ Cardinal Health
+2023  CBTW, Belgium: Datadog for Sodexo across 2,500+ VMs, Kong for Toyota Motor Europe and Daikin
+      (found and reported a bug in Kong itself) · co-authored "What's New in Spring Boot 3"
+2020  Software Engineer II @ Cardinal Health
+```
 
-### 💬 Random Dev Quote
+### `$ which tools`
 
-<br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,python,ts,react,supabase,postgres,redis,linux&theme=dark&perline=10" alt="Java, Spring, Kafka, Python, TypeScript, React, Supabase, Postgres, Redis, Linux" /><br/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,githubactions,gcp,aws,grafana,prometheus&theme=dark&perline=10" alt="Kubernetes, Docker, Terraform, Ansible, GitHub Actions, GCP, AWS, Grafana, Prometheus" />
+</p>
 
-<a href="https://github.com/piyushsuthar/github-readme-quotes">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&author=John%20Johnson" width="70%" />
-</a>
+### `$ git log --graph`
 
-<br/><br/>
+<img src="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/profile-cards/profile-details.svg" width="100%" alt="Contribution details" />
 
-<img src="https://komarev.com/ghpvc/?username=MichelBitar99&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake.svg" />
+  <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/MichelBitar99/MichelBitar99/output/github-snake.svg" width="100%" />
+</picture>
 
-<br/><br/>
-
-<samp><b>~ "Ship it, then fix it. But please... write the tests first." ~</b></samp>
-
-</div>
+<p align="center">
+  <a href="https://michelbitar.dev"><img src="https://img.shields.io/badge/%24%20open%20michelbitar.dev-try%20the%20terminal%20%E2%86%92-ffb020?style=for-the-badge&labelColor=0f1012" alt="Open michelbitar.dev and try the terminal" /></a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=MichelBitar99&style=flat-square&color=0f1012&label=views" alt="Profile views" />
+</p>

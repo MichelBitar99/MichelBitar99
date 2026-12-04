@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/profile-cards.yml]
 
 permissions:
   contents: write
@@ -13,10 +16,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # Generates every theme locally; AUTO_PUSH is off so nothing lands on main.
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_PAT }}
         with:
           USERNAME: MichelBitar99
-          BRANCH_NAME: profile-summary-cards
           UTC_OFFSET: -5
+          AUTO_PUSH: false
+
+      # Keep only the card the README uses.
+      - run: |
+          mkdir -p dist
+          cp profile-summary-card-output/tokyonight/0-profile-details.svg dist/profile-details.svg
+
+      # Replaces the profile-cards branch with that single file, without adding history to main.
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: profile-cards
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
